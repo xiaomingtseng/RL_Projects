@@ -1,0 +1,14 @@
+[project]
+name = "rl-gridworld-hw1"
+version = "0.1.0"
+description = "4x4+1 GridWorld with policy iteration and value iteration"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[build-system]
+requires = ["hatchling>=1.24.0"]
+build-backend = "hatchling.build"
+
+[tool.uv]
+package = false
